@@ -1,7 +1,5 @@
 # NEXA — Streaming Live RAG
 
-## Samsung PRISM Hackathon - Theme 4
-
 ### PPT + Demo Video
 
 **[View PPT and Demo Video on Google Drive]:  https://drive.google.com/drive/folders/1RYLjAWMb_PPEaUZRZsl6RPCYOLiwi3AF?usp=sharing**
@@ -12,9 +10,7 @@ The Google Drive contains:
 
 ---
 
-# About Theme 4 — Streaming Live RAG
-
-The Samsung PRISM Theme 4 problem focuses on building a **Streaming Live RAG** system that can process continuously changing user input instead of waiting for one complete, perfectly structured query.
+# About — Streaming Live RAG
 
 In a real conversation, users may:
 
